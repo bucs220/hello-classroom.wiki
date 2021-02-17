@@ -9,12 +9,9 @@ None of git, Github or Gitlab have specific copy-prevention/anti-plagiarism code
 
 # What Github Classrooms Can't Do
 
-- Nothing stops one student from giving the files to another student via thumb drive, etc. then having the second student do a `git-commit amend` to change
-authorship of the repository history.
+- Nothing stops one student from giving the files to another student via thumb drive, etc. then having the second student do a `git-commit amend` to change authorship of the repository history.
 - Nothing in Github Classroom stops one student from changing permissions on a local filesystem and allowing another user to copy their working directory.
-- Github Classroom doesn't perform any measurement of repository similarity. You will still need tools like [MOSS](http://theory.stanford.edu/~aiken/moss/).
+- Github Classroom doesn't perform any measurement of repository similarity. You'll still need tools like [MOSS](http://theory.stanford.edu/~aiken/moss/).
 
-Simply put, Git and Github only assure academic integrity to the same
-extent as the file system the students are sharing (which is to say,
-very thinly at best in our case). **To some degree, you and the TAs will
-still have to police for integrity violations.**
+Simply put, Git and Github only assure academic integrity to the same extent as the file system the students are sharing (which is to say, very thinly at best in our case). 
+**To some degree, you and the TAs must remain vigilant for integrity violations.**
