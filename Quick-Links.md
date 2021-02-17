@@ -14,3 +14,6 @@
 Using Github Classroom is mostly transparent to students. However...
 
 - [Github Education Starter Pack](https://education.github.com/pack): **Have your students sign up here at the start of the semester**. This sets their Github accounts as "student" and thus they can create private repositories free, similar to the Github "Pro" subscription. It also comes with some free academic kits like AWS Educate and Travis-CI that are expensive otherwise!
+
+### For CS220 Assistants
+- [F17-content](https://github.com/bucs220/F17-content) contains an archived repository with all teaching materials Matthew Cole created for the Fall 2017 CS220 course. See Professor Prakash or Matthew if you don't have access.
