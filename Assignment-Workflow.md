@@ -5,8 +5,8 @@
 2. Assemble the files for the assignment template repository:
     - the assignment handout (see **assignment/assignment.pdf**) with tasks, input cases, and output cases, as well as any desired instructional narrative. Remember to include a grading rubric for each task (e.g. point value, any partial credit conditions, etc.)
     - a header file (see **assignment/functions.h**) with all function prototypes that must be implemented. This header should itself include any required headers.
-    - a basic test suite (see **assignment/test.c**) that the students can use to test their implementations against the inputs and outputs in the handout.
-    - a Makefile (see **assignment/Makefile**) that you will also use to build their code. Initially you might provide a complete Makefile, but later in the course you might provide an increasingly sparse skeleton as they learn how to use Make, the compiler, the linker, etc.
+    - a basic test suite (see **assignment/test.c**) that the students can use to test their implementations against the inputs and outputs in the handout. Note that you will have to hardcode the expected outputs since you probably won't have the solutions library (see _During Assignment_ below).
+    - a Makefile (see **assignment/Makefile**) that you will also use to build their code. Initially you might provide a complete Makefile, but later in the course you can provide an increasingly sparse skeleton as they learn how to use Make, the compiler, the linker, etc.
 3. Create the Github Classroom assignment, see below.
 4. Create the Blackboard/MyCourses assignment. This assignment should give the link to accept the Github Classroom assignment. Remind the students not to submit any code here, only the SHA hash identifying the commit that should be checked out for grading.
 
@@ -19,7 +19,7 @@
 ## During Assignment
 1. Expand the test cases in the test suite to fully test the implementation of each function. A good rule of thumb is to have enough test cases to cover the point value of the task.
 2. Answer student questions or requests for clarification. You can do this by direct email, a class message board, Slack/Mattermost, or by having students open issues on their repository.
-3. Create a static linked library (see **assignment/libfunctions.a** produced by )
+3. Create a static linked library (see **libfunctions.a** produced by **assignments/Makefile**)
 
 ## After the Deadline
 1. Use **scripts/classroom-clone.sh** to clone all repositories in the classroom's assignment.
